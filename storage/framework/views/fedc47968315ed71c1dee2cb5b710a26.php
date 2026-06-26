@@ -1,0 +1,1 @@
+<?php /**PATH C:\Users\lenovo\Desktop\fs dev\laravel\gestion_magasin\resources\views/components/modal.blade.php ENDPATH**/ ?>
